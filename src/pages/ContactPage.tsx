@@ -248,8 +248,7 @@ export default function ContactPage() {
                       Enviar solicitud
                     </button>
                     <button
-                      type="button"
-                      onClick={sendToWhatsApp}
+                      type="submit"
                       className="liquid-glass border border-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black flex items-center justify-center gap-2"
                     >
                       <WhatsAppIcon className="h-4 w-4" />
