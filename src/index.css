@@ -20,6 +20,11 @@ body {
   overflow: hidden;
 }
 
+/* Sin esto, el `position: relative` de arriba anula la utilidad `absolute` de Tailwind. */
+.liquid-glass.absolute {
+  position: absolute;
+}
+
 .hero-grid {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
