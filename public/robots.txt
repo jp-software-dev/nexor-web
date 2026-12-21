@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nexor.vanguarddevsec.com/sitemap.xml
+Sitemap: https://nexor-industrial-web.vercel.app/sitemap.xml

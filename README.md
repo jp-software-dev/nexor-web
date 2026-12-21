@@ -7,7 +7,7 @@
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Live demo:** <https://nexor.vanguarddevsec.com> (also at <https://nexor-industrial-web.vercel.app>)
+**Live demo:** <https://nexor-industrial-web.vercel.app>
 
 Corporate website for **NEXOR Industrial**, a company offering precision manufacturing, industrial automation and bionic robotics (robotic end-effectors and prostheses) to other businesses. The site presents its solutions, specs, success cases and certifications, and turns visitors into leads by sending quote requests straight to the sales team's WhatsApp.
 
