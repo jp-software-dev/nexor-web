@@ -7,7 +7,7 @@
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Live demo:** <https://nexor-industrial-web.vercel.app>
+**Live demo:** <https://nexor.vanguarddevsec.com> (also at <https://nexor-industrial-web.vercel.app>)
 
 Corporate website for **NEXOR Industrial**, a company offering precision manufacturing, industrial automation and bionic robotics (robotic end-effectors and prostheses) to other businesses. The site presents its solutions, specs, success cases and certifications, and turns visitors into leads by sending quote requests straight to the sales team's WhatsApp.
 
@@ -25,7 +25,7 @@ It is a React + TypeScript single-page application built with Vite and styled wi
 | `/nosotros` | About | Company story, mission and vision, and values. |
 | `/contacto` | Contact | Full contact form, address, hours and an embedded Google Map. |
 
-Unknown routes fall back to the home page.
+Unknown routes fall back to the home page. `/#especificaciones` opens the home page at the spec sheet.
 
 ## Features
 
@@ -99,7 +99,18 @@ Vite prints the local URL (usually <http://localhost:5173>).
 
 - **Company data, WhatsApp number, address, hours and map:** `src/config/site.ts`.
 - **Services, success cases, stats and certifications:** the files in `src/data/`. New services get their own detail page automatically through their `slug`.
-- **SEO:** the `useDocumentMeta` call at the top of each page, plus the base tags and JSON-LD in `index.html`. Update the domain in `robots.txt` and `sitemap.xml` before going live.
+- **SEO:** the `useDocumentMeta` call at the top of each page, plus the base tags and JSON-LD in `index.html`. The domain appears in `src/config/site.ts`, `index.html`, `public/robots.txt` and `public/sitemap.xml`; change it in all four if it moves.
+
+## Branches
+
+| Branch | Purpose |
+| --- | --- |
+| `main` | Default branch and production. |
+| `development` | Day-to-day work. Vercel builds a preview from it; merge into `main` to publish. |
+
+## Pending real data
+
+These are still placeholders and should be replaced before using the site commercially: contact email (`contacto@tudominio.com`), street address (`src/config/site.ts` and the JSON-LD in `index.html`) and the social media links in `src/components/Footer.tsx`.
 
 ## Deployment
 

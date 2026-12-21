@@ -1,23 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.tudominio.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://nexor.vanguarddevsec.com/</loc>
   </url>
   <url>
-    <loc>https://www.tudominio.com/servicios/arquitectura-b2b-premium</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nexor.vanguarddevsec.com/soluciones</loc>
   </url>
   <url>
-    <loc>https://www.tudominio.com/servicios/arquitectura-comercial</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nexor.vanguarddevsec.com/soluciones/maquinado-cnc-precision</loc>
   </url>
   <url>
-    <loc>https://www.tudominio.com/contacto</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://nexor.vanguarddevsec.com/soluciones/fabricacion-estructuras-metalicas</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/soluciones/automatizacion-mantenimiento-industrial</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/soluciones/diseno-manufactura-herramentales</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/proyectos</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/calidad</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/nosotros</loc>
+  </url>
+  <url>
+    <loc>https://nexor.vanguarddevsec.com/contacto</loc>
   </url>
 </urlset>
