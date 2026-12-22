@@ -56,6 +56,13 @@ export default function ContactPage() {
     setForm((prev) => ({ ...prev, [field]: e.target.value }));
   };
 
+  // `required` alone accepts values made only of spaces.
+  const isFormValid =
+    form.name.trim().length > 0 &&
+    form.company.trim().length > 0 &&
+    form.email.trim().length > 0 &&
+    form.solution.length > 0;
+
   const buildWhatsAppMessage = () => {
     const safe = {
       name: sanitizeInput(form.name),
@@ -80,6 +87,7 @@ export default function ContactPage() {
   const sendToWhatsApp = () => {
     // Honeypot: bots fill every field, real users never see it. Bail out silently.
     if (form.website) return;
+    if (!isFormValid) return;
     window.open(buildWhatsAppLink(buildWhatsAppMessage()), '_blank', 'noopener,noreferrer');
     setSubmitted(true);
   };
@@ -151,6 +159,8 @@ export default function ContactPage() {
                     <input
                       id="name"
                       required
+                      pattern=".*\S.*"
+                      title="Este campo no puede estar vacío"
                       value={form.name}
                       onChange={handleChange('name')}
                       className="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-white/40"
@@ -165,6 +175,8 @@ export default function ContactPage() {
                     <input
                       id="company"
                       required
+                      pattern=".*\S.*"
+                      title="Este campo no puede estar vacío"
                       value={form.company}
                       onChange={handleChange('company')}
                       className="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-white/40"
