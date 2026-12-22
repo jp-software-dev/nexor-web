@@ -1,16 +1,16 @@
 import { Link } from 'react-router-dom';
 import { Instagram, Linkedin, Facebook, MapPin, Phone, Mail, Clock } from 'lucide-react';
 import { siteConfig, buildWhatsAppLink } from '../config/site';
+import { solutions } from '../data/solutions';
 
-const solutionLinks = [
-  { label: 'Efectores Finales', href: '/soluciones' },
-  { label: 'Prótesis Biónicas', href: '/soluciones' },
-  { label: 'Sistemas Hápticos', href: '/soluciones' },
-  { label: 'Retrofit Robótico', href: '/soluciones' },
-];
+const solutionLinks = solutions.map((solution) => ({
+  label: solution.title,
+  href: `/soluciones/${solution.slug}`,
+}));
 
 const navLinks = [
   { label: 'Inicio', href: '/' },
+  { label: 'Nosotros', href: '/nosotros' },
   { label: 'Tecnología', href: '/calidad' },
   { label: 'Casos de Éxito', href: '/proyectos' },
   { label: 'Especificaciones', href: '/#especificaciones' },
@@ -75,21 +75,12 @@ export default function Footer() {
             <ul className="mt-4 space-y-3">
               {navLinks.map((link) => (
                 <li key={link.label}>
-                  {link.href.includes('#') ? (
-                    <a
-                      href={link.href}
-                      className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
-                    >
-                      {link.label}
-                    </a>
-                  ) : (
-                    <Link
-                      to={link.href}
-                      className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
-                    >
-                      {link.label}
-                    </Link>
-                  )}
+                  <Link
+                    to={link.href}
+                    className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
+                  >
+                    {link.label}
+                  </Link>
                 </li>
               ))}
             </ul>
