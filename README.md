@@ -1,4 +1,4 @@
-# NEXOR Industrial — B2B Website
+# NEXOR Industrial — Sitio web B2B
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -7,78 +7,78 @@
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Live demo:** <https://nexor-industrial-web.vercel.app>
+**Demo en vivo:** <https://nexor-industrial-web.vercel.app>
 
-Corporate website for **NEXOR Industrial**, a company that offers precision manufacturing, industrial automation and bionic robotics (robotic end effectors and prostheses) to other companies. It presents their solutions, specifications, case studies and certifications, and turns visitors into leads by sending quote requests straight to the sales team's WhatsApp.
+Sitio corporativo de **NEXOR Industrial**, una empresa que ofrece manufactura de precisión, automatización industrial y robótica biónica (efectores robóticos y prótesis) a otras empresas. Presenta sus soluciones, especificaciones, casos de éxito y certificaciones, y convierte a las visitas en prospectos enviando las solicitudes de cotización directo al WhatsApp del equipo de ventas.
 
-It is a single-page application in React and TypeScript, built with Vite and styled with Tailwind CSS. Pages are handled on the client with React Router, and all the content lives in typed data files, so it can be edited without touching the components.
+Es una aplicación de una sola página en React y TypeScript, compilada con Vite y con estilos de Tailwind CSS. Las páginas se manejan en el cliente con React Router y todo el contenido vive en archivos de datos tipados, para editarlo sin tocar los componentes.
 
-## Pages
+## Páginas
 
-| Route | Page | What it shows |
+| Ruta | Página | Qué muestra |
 | --- | --- | --- |
-| `/` | Home | Hero with video, product gallery with parallax, control software panel, filterable spec sheet, contact form, certifications, solutions overview, why choose us, case studies and a final call to action. |
-| `/soluciones` | Solutions | The 4 service lines: CNC machining, metal structures, automation and maintenance, and tooling. |
-| `/soluciones/:slug` | Solution detail | Description, capabilities, target industries and a 5-step work process for each service. |
-| `/proyectos` | Projects | Case studies by sector, with client type, what was done and the result. |
-| `/calidad` | Quality | Certifications (ISO 9001, ISO 14001, CMM control) and quality values. |
-| `/nosotros` | About us | The company's history, mission, vision and values. |
-| `/contacto` | Contact | Full form, address, opening hours and Google map. |
+| `/` | Inicio | Portada con video, galería de producto con parallax, panel del software de control, ficha técnica con filtros, formulario de contacto, certificaciones, resumen de soluciones, por qué elegirnos, casos de éxito y llamado final a la acción. |
+| `/soluciones` | Soluciones | Las 4 líneas de servicio: maquinado CNC, estructuras metálicas, automatización y mantenimiento, y herramentales. |
+| `/soluciones/:slug` | Detalle de solución | Descripción, capacidades, industrias objetivo y proceso de trabajo en 5 pasos de cada servicio. |
+| `/proyectos` | Proyectos | Casos de éxito por sector, con tipo de cliente, lo que se hizo y el resultado. |
+| `/calidad` | Calidad | Certificaciones (ISO 9001, ISO 14001, control CMM) y valores de calidad. |
+| `/nosotros` | Nosotros | Historia, misión, visión y valores de la empresa. |
+| `/contacto` | Contacto | Formulario completo, dirección, horarios y mapa de Google. |
 
-Unknown routes lead to the home page. `/#especificaciones` opens the home page at the spec sheet.
+Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en la ficha técnica.
 
-## Features
+## Funciones
 
-- **WhatsApp lead forms:** the home form and the contact form compose a message with the data and open it in WhatsApp through a `wa.me` link. No backend or database required. The contact form lets the visitor choose the service of interest.
-- **Form protection:** hidden honeypot field against bots, phone field that accepts digits only, email validation, removal of `<` and `>` in every field before building the message, and submit buttons disabled until the required fields are filled in.
-- **Floating WhatsApp button:** always visible to start a conversation from any page.
-- **Filterable spec sheet:** specifications grouped in Industrial, Clinical and Haptic tabs.
-- **Control software preview:** simulated panel with metrics and small SVG charts.
-- **Motion:** looping hero video, parallax images (`useParallax` hook with `requestAnimationFrame`), reveal on scroll (`Reveal` component with `IntersectionObserver`), headings animated letter by letter and "liquid glass" style cards.
-- **Per-page SEO:** the `useDocumentMeta` hook updates the title, description, Open Graph and Twitter tags and the canonical URL on every route. `index.html` includes JSON-LD structured data (`Manufacturer`), plus `robots.txt` and `sitemap.xml`.
-- **Navigation:** responsive bar with a mobile menu and a scroll back to the top of the page on every route change.
-- **Responsive design:** mobile-first Tailwind classes; the filter tabs scroll horizontally on small screens.
+- **Formularios de prospectos por WhatsApp:** el formulario del inicio y el de contacto redactan un mensaje con los datos y lo abren en WhatsApp con un enlace `wa.me`. No requiere backend ni base de datos. El de contacto permite elegir el servicio de interés.
+- **Protección del formulario:** campo trampa oculto contra bots, teléfono que solo admite dígitos, validación de correo, eliminación de `<` y `>` en todos los campos antes de armar el mensaje y botones de envío deshabilitados hasta llenar lo obligatorio.
+- **Botón flotante de WhatsApp:** siempre visible para iniciar una conversación desde cualquier página.
+- **Ficha técnica con filtros:** especificaciones agrupadas en pestañas Industrial, Clínica y Háptica.
+- **Vista previa del software de control:** panel simulado con métricas y pequeñas gráficas en SVG.
+- **Movimiento:** video de portada en bucle, imágenes con parallax (hook `useParallax` con `requestAnimationFrame`), aparición al desplazarse (componente `Reveal` con `IntersectionObserver`), títulos animados letra por letra y tarjetas con estilo de «vidrio líquido».
+- **SEO por página:** el hook `useDocumentMeta` actualiza título, descripción, etiquetas Open Graph y Twitter y la URL canónica en cada ruta. `index.html` incluye datos estructurados JSON-LD (`Manufacturer`), además de `robots.txt` y `sitemap.xml`.
+- **Navegación:** barra adaptable con menú móvil y regreso al inicio de la página en cada cambio de ruta.
+- **Diseño adaptable:** clases de Tailwind pensadas primero para móvil; las pestañas de filtro se desplazan horizontalmente en pantallas chicas.
 
-## Tech stack
+## Tecnologías
 
-| Layer | Tools |
+| Capa | Herramientas |
 | --- | --- |
-| UI | React 18, TypeScript |
-| Routing | React Router 7 |
-| Styles | Tailwind CSS 3, PostCSS, Autoprefixer and custom CSS for the glass effect |
-| Icons | Lucide React |
-| Build | Vite 5 |
-| Fonts | Inter (Google Fonts) |
-| Hosting | Vercel |
+| Interfaz | React 18, TypeScript |
+| Rutas | React Router 7 |
+| Estilos | Tailwind CSS 3, PostCSS, Autoprefixer y CSS propio para el efecto de vidrio |
+| Iconos | Lucide React |
+| Compilación | Vite 5 |
+| Fuentes | Inter (Google Fonts) |
+| Alojamiento | Vercel |
 
-## Project structure
+## Estructura del proyecto
 
 ```
 nexor-web/
-├── index.html              # Base meta tags, JSON-LD and fonts
+├── index.html              # Metaetiquetas base, JSON-LD y fuentes
 ├── public/
-│   ├── assets/             # Favicon and images
+│   ├── assets/             # Favicon e imágenes
 │   ├── robots.txt
 │   ├── sitemap.xml
-│   └── _redirects          # SPA fallback for Netlify-style hosting
+│   └── _redirects          # Respaldo SPA para alojamientos tipo Netlify
 ├── src/
-│   ├── main.tsx            # Entry point and router
-│   ├── App.tsx             # Route definitions
-│   ├── layouts/            # Shared layout (footer and WhatsApp button)
-│   ├── pages/              # One component per route
-│   ├── components/         # Sections and UI pieces (Hero, B2BLeadForm, TechSpecsSection…)
-│   ├── data/               # Solutions, case studies, stats and certifications
+│   ├── main.tsx            # Punto de entrada y enrutador
+│   ├── App.tsx             # Definición de rutas
+│   ├── layouts/            # Disposición común (pie y botón de WhatsApp)
+│   ├── pages/              # Un componente por ruta
+│   ├── components/         # Secciones y piezas de interfaz (Hero, B2BLeadForm, TechSpecsSection…)
+│   ├── data/               # Soluciones, casos de éxito, cifras y certificaciones
 │   ├── hooks/              # useParallax, useDocumentMeta
-│   ├── config/site.ts      # Company data, WhatsApp and utilities
-│   └── index.css           # Tailwind layers and custom styles
+│   ├── config/site.ts      # Datos de la empresa, WhatsApp y utilidades
+│   └── index.css           # Capas de Tailwind y estilos propios
 ├── tailwind.config.js
 ├── vite.config.ts
-└── vercel.json             # SPA rewrite to index.html
+└── vercel.json             # Reescritura SPA hacia index.html
 ```
 
-## Run it locally
+## Ejecutarlo en local
 
-Requirements: [Node.js](https://nodejs.org/) 18 or later.
+Requisitos: [Node.js](https://nodejs.org/) 18 o superior.
 
 ```bash
 git clone https://github.com/jp-software-dev/nexor-web.git
@@ -87,31 +87,31 @@ npm install
 npm run dev
 ```
 
-Vite prints the local URL (usually <http://localhost:5173>).
+Vite muestra la URL local (normalmente <http://localhost:5173>).
 
-| Command | What it does |
+| Comando | Qué hace |
 | --- | --- |
-| `npm run dev` | Starts the development server with hot reload. |
-| `npm run build` | Type-checks with `tsc` and builds into `dist/`. |
-| `npm run preview` | Serves the production build locally. |
+| `npm run dev` | Inicia el servidor de desarrollo con recarga automática. |
+| `npm run build` | Revisa tipos con `tsc` y compila en `dist/`. |
+| `npm run preview` | Sirve la compilación de producción en local. |
 
-## Customization
+## Personalización
 
-- **Company data, WhatsApp, address, opening hours and map:** `src/config/site.ts`.
-- **Services, case studies, stats and certifications:** files in `src/data/`. New services get their detail page automatically through their `slug`.
-- **SEO:** the `useDocumentMeta` call at the top of each page, plus the base tags and JSON-LD in `index.html`. The domain appears in `src/config/site.ts`, `index.html`, `public/robots.txt` and `public/sitemap.xml`; if it changes, update all four.
+- **Datos de la empresa, WhatsApp, dirección, horarios y mapa:** `src/config/site.ts`.
+- **Servicios, casos de éxito, cifras y certificaciones:** archivos de `src/data/`. Los servicios nuevos obtienen su página de detalle automáticamente mediante su `slug`.
+- **SEO:** la llamada a `useDocumentMeta` al inicio de cada página, más las etiquetas base y el JSON-LD de `index.html`. El dominio aparece en `src/config/site.ts`, `index.html`, `public/robots.txt` y `public/sitemap.xml`; si cambia, actualízalo en los cuatro.
 
-## Branches
+## Ramas
 
-| Branch | Purpose |
+| Rama | Propósito |
 | --- | --- |
-| `main` | Main branch and production. |
-| `development` | Day-to-day work. Vercel generates a preview; merged into `main` to publish. |
+| `main` | Rama principal y producción. |
+| `development` | Trabajo diario. Vercel genera una vista previa; se integra a `main` para publicar. |
 
-## Real data still pending
+## Datos reales pendientes
 
-These are still sample values and should be replaced before using the site commercially: the contact email (`contacto@tudominio.com`), the address (`src/config/site.ts` and the JSON-LD in `index.html`) and the social network links in `src/components/Footer.tsx`.
+Estos siguen siendo de ejemplo y conviene reemplazarlos antes de usar el sitio comercialmente: correo de contacto (hoy muestra «tu correo aquí», en `src/config/site.ts`), dirección (`src/config/site.ts` y el JSON-LD de `index.html`) y los enlaces de redes sociales en `src/components/Footer.tsx`.
 
-## Deployment
+## Despliegue
 
-Deployed on Vercel. `vercel.json` rewrites every route to `index.html` so React Router can serve direct visits to pages such as `/contacto`. Build command: `npm run build`; output folder: `dist`.
+Desplegado en Vercel. `vercel.json` reescribe todas las rutas a `index.html` para que React Router atienda las visitas directas a páginas como `/contacto`. Comando de compilación: `npm run build`; carpeta de salida: `dist`.

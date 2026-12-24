@@ -107,7 +107,7 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="h-4 w-4 mt-0.5 shrink-0 text-gray-400" strokeWidth={1.5} />
                 <a
-                  href={`mailto:${siteConfig.email}`}
+                  href="#"
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
                 >
                   {siteConfig.email}
