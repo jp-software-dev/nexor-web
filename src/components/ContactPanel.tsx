@@ -31,7 +31,7 @@ export default function ContactPanel() {
           <Mail className="h-5 w-5 mt-0.5 shrink-0 text-white" />
           <div>
             <p className="text-sm text-gray-400">Correo</p>
-            <a href={`mailto:${siteConfig.email}`} className="text-white hover:text-gray-300">
+            <a href="#" className="text-white hover:text-gray-300">
               {siteConfig.email}
             </a>
           </div>

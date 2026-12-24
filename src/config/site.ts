@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'NEXOR Industrial',
   tagline: 'Manufactura de precisión y soluciones industriales',
   domain: 'https://nexor-industrial-web.vercel.app',
-  email: 'contacto@tudominio.com',
+  email: 'tu correo aquí',
   whatsappNumber: '527298369274',
   city: 'Ciudad de México',
   addressDisplay: 'Av. Principal #123, Colonia Centro, Ciudad de México.',
