@@ -13,6 +13,18 @@ Sitio corporativo de **NEXOR Industrial**, una empresa que ofrece manufactura de
 
 Es una aplicación de una sola página en React y TypeScript, compilada con Vite y con estilos de Tailwind CSS. Las páginas se manejan en el cliente con React Router y todo el contenido vive en archivos de datos tipados, para editarlo sin tocar los componentes.
 
+## Recorrido del sitio
+
+<img src="docs/recorrido.gif" alt="Recorrido en video de todo el sitio" width="100%">
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/inicio.jpg" alt="Inicio" width="100%"><br><sub>Inicio</sub></td><td width="50%" valign="top"><img src="docs/nosotros.jpg" alt="Nosotros" width="100%"><br><sub>Nosotros</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/soluciones.jpg" alt="Soluciones" width="100%"><br><sub>Soluciones</sub></td><td width="50%" valign="top"><img src="docs/proyectos.jpg" alt="Proyectos" width="100%"><br><sub>Proyectos</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/calidad.jpg" alt="Calidad" width="100%"><br><sub>Calidad</sub></td><td width="50%" valign="top"><img src="docs/contacto.jpg" alt="Contacto" width="100%"><br><sub>Contacto</sub></td></tr>
+</table>
+
+**Redes enlazadas en el pie:** [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec) · [LinkedIn](https://www.linkedin.com/in/vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
+
 ## Páginas
 
 | Ruta | Página | Qué muestra |
@@ -31,7 +43,7 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 
 - **Formularios de prospectos por WhatsApp:** el formulario del inicio y el de contacto redactan un mensaje con los datos y lo abren en WhatsApp con un enlace `wa.me`. No requiere backend ni base de datos. El de contacto permite elegir el servicio de interés.
 - **Protección del formulario:** campo trampa oculto contra bots, teléfono que solo admite dígitos, validación de correo, eliminación de `<` y `>` en todos los campos antes de armar el mensaje y botones de envío deshabilitados hasta llenar lo obligatorio.
-- **Botón flotante de WhatsApp:** siempre visible para iniciar una conversación desde cualquier página.
+- **Botón flotante de WhatsApp:** de 70 px (60 px en teléfono), con doble latido, onda verde y la nube «¿Hablamos?».
 - **Ficha técnica con filtros:** especificaciones agrupadas en pestañas Industrial, Clínica y Háptica.
 - **Vista previa del software de control:** panel simulado con métricas y pequeñas gráficas en SVG.
 - **Movimiento:** video de portada en bucle, imágenes con parallax (hook `useParallax` con `requestAnimationFrame`), aparición al desplazarse (componente `Reveal` con `IntersectionObserver`), títulos animados letra por letra y tarjetas con estilo de «vidrio líquido».
