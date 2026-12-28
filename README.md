@@ -34,7 +34,7 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 - **Botón flotante de WhatsApp:** siempre visible para iniciar una conversación desde cualquier página.
 - **Ficha técnica con filtros:** especificaciones agrupadas en pestañas Industrial, Clínica y Háptica.
 - **Vista previa del software de control:** panel simulado con métricas y pequeñas gráficas en SVG.
-- **Movimiento:** video de portada en bucle, imágenes con parallax (hook `useParallax` con `requestAnimationFrame`), aparición al desplazarse (componente `Reveal` con `IntersectionObserver`), títulos animados letra por letra y tarjetas con estilo de «vidrio líquido».
+- **Movimiento:** video de portada en bucle, imágenes con parallax (hook `useParallax` con `requestAnimationFrame`), aparición al desplazarse (componente `Reveal` con `IntersectionObserver`), títulos animados letra por letra.
 - **SEO por página:** el hook `useDocumentMeta` actualiza título, descripción, etiquetas Open Graph y Twitter y la URL canónica en cada ruta. `index.html` incluye datos estructurados JSON-LD (`Manufacturer`), además de `robots.txt` y `sitemap.xml`.
 - **Navegación:** barra adaptable con menú móvil y regreso al inicio de la página en cada cambio de ruta.
 - **Diseño adaptable:** clases de Tailwind pensadas primero para móvil; las pestañas de filtro se desplazan horizontalmente en pantallas chicas.
@@ -45,10 +45,10 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 | --- | --- |
 | Interfaz | React 18, TypeScript |
 | Rutas | React Router 7 |
-| Estilos | Tailwind CSS 3, PostCSS, Autoprefixer y CSS propio para el efecto de vidrio |
+| Estilos | Tailwind CSS 3, PostCSS, Autoprefixer y CSS propio para los paneles y el botón de WhatsApp |
 | Iconos | Lucide React |
 | Compilación | Vite 5 |
-| Fuentes | Inter (Google Fonts) |
+| Fuentes | Barlow (Google Fonts) |
 | Alojamiento | Vercel |
 
 ## Estructura del proyecto

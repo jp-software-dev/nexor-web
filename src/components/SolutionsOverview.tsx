@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import Reveal from './Reveal';
 import { solutions } from '../data/solutions';
 
@@ -13,9 +13,8 @@ export default function SolutionsOverview({ showHeading = true }: SolutionsOverv
       <div className="mx-auto max-w-6xl">
         {showHeading && (
           <Reveal duration={800}>
-            <span className="text-sm uppercase tracking-widest text-gray-400">Soluciones</span>
             <h2
-              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
+              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
               style={{ letterSpacing: '-0.03em' }}
             >
               Capacidad de manufactura para cada etapa de tu proceso.
@@ -26,44 +25,44 @@ export default function SolutionsOverview({ showHeading = true }: SolutionsOverv
           </Reveal>
         )}
 
-        <div className="grid gap-8 md:grid-cols-2">
-          {solutions.map((solution, index) => (
-            <Reveal key={solution.id} delay={index * 100}>
-              <div
-                className={`liquid-glass rounded-2xl p-8 flex flex-col h-full border ${
-                  solution.highlighted ? 'border-white/30' : 'border-white/10'
-                }`}
-              >
-                {solution.highlighted && (
-                  <span className="mb-4 inline-block w-fit rounded-full bg-white text-black text-xs font-medium px-3 py-1">
-                    Más solicitado
-                  </span>
-                )}
-
-                <span className="text-sm text-gray-400">{solution.category}</span>
-                <h3 className="text-xl md:text-2xl font-medium mt-1 mb-3" style={{ letterSpacing: '-0.02em' }}>
+        <div className="divide-y divide-white/10">
+          {[...solutions].sort((a, b) => Number(Boolean(b.highlighted)) - Number(Boolean(a.highlighted))).map((solution) => (
+            <article
+              key={solution.id}
+              className={
+                solution.highlighted
+                  ? 'panel rounded-2xl p-8 md:p-12 mb-6'
+                  : 'grid gap-4 py-8 md:grid-cols-[1fr_auto] md:items-center md:gap-10'
+              }
+            >
+              <div>
+                <h3 className={solution.highlighted ? 'text-2xl md:text-3xl font-medium mb-2' : 'text-xl font-medium mb-1'}>
                   {solution.title}
                 </h3>
-                <p className="text-gray-300 text-sm md:text-base mb-6">{solution.shortDescription}</p>
-
-                <ul className="space-y-3 mb-8 flex-1">
-                  {solution.capabilities.slice(0, 3).map((capability) => (
-                    <li key={capability} className="flex items-start gap-3 text-sm text-gray-200">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-white" />
-                      <span>{capability}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <Link
-                  to={`/soluciones/${solution.slug}`}
-                  className="inline-flex items-center justify-center gap-2 bg-white text-black text-center px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-gray-100"
-                >
-                  Conocer solución
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
+                <p className="text-sm text-gray-500 mb-3">{solution.category}</p>
+                <p className="text-gray-300 max-w-2xl">{solution.shortDescription}</p>
+                {solution.highlighted && (
+                  <ul className="mt-6 space-y-3">
+                    {solution.capabilities.slice(0, 3).map((capability) => (
+                      <li key={capability} className="flex items-start gap-3 text-sm text-gray-200">
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-white" />
+                        <span>{capability}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
-            </Reveal>
+              <Link
+                to={`/soluciones/${solution.slug}`}
+                className={`w-fit rounded-lg px-6 py-3 font-medium transition-colors duration-200 ${
+                  solution.highlighted
+                    ? 'mt-8 inline-block bg-white text-black hover:bg-gray-200'
+                    : 'border border-white/25 text-white hover:bg-white hover:text-black'
+                }`}
+              >
+                Conocer solución
+              </Link>
+            </article>
           ))}
         </div>
       </div>

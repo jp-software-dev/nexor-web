@@ -29,26 +29,23 @@ export default function WhyUs() {
     <section className="bg-black text-white px-6 py-24 md:px-12 lg:px-16">
       <div className="mx-auto max-w-6xl">
         <Reveal duration={800}>
-          <span className="text-sm uppercase tracking-widest text-gray-400">Por qué NEXOR</span>
           <h2
-            className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-16 max-w-2xl"
+            className="text-3xl md:text-4xl lg:text-5xl font-normal mb-16 max-w-2xl"
             style={{ letterSpacing: '-0.03em' }}
           >
             Un socio de manufactura, no solo un proveedor.
           </h2>
         </Reveal>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {reasons.map((reason, index) => (
-            <Reveal key={reason.title} delay={index * 100}>
-              <div className="liquid-glass border border-white/10 rounded-2xl p-6 h-full">
-                <reason.icon className="h-6 w-6 text-white mb-4" />
-                <h3 className="text-base font-medium mb-2">{reason.title}</h3>
-                <p className="text-sm text-gray-400">{reason.description}</p>
-              </div>
-            </Reveal>
+        <ul className="divide-y divide-white/10 border-y border-white/10">
+          {reasons.map((reason) => (
+            <li key={reason.title} className="flex flex-col gap-2 py-6 md:flex-row md:items-center md:gap-8">
+              <reason.icon className="h-6 w-6 shrink-0 text-white" />
+              <h3 className="text-lg font-medium md:w-72">{reason.title}</h3>
+              <p className="text-gray-400 md:flex-1">{reason.description}</p>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

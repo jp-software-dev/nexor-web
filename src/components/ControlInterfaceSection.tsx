@@ -21,9 +21,8 @@ export default function ControlInterfaceSection() {
     <section className="bg-black text-white px-6 py-24 md:px-12 lg:px-16 overflow-hidden">
       <div className="mx-auto max-w-6xl grid gap-16 lg:grid-cols-2 lg:items-center">
         <Reveal duration={800}>
-          <span className="text-sm uppercase tracking-widest text-gray-400">Interfaz de Control</span>
           <h2
-            className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-lg"
+            className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-lg"
             style={{ letterSpacing: '-0.03em' }}
           >
             Un ecosistema de software que habla el idioma de tu ingeniería.
@@ -45,15 +44,8 @@ export default function ControlInterfaceSection() {
 
         <Reveal delay={200}>
           <div className="relative mx-auto max-w-md py-6">
-            <div className="liquid-glass absolute -bottom-6 -right-4 w-3/4 rounded-2xl border border-white/10 rotate-3 h-40 sm:h-48" />
-
-            <div className="liquid-glass relative rounded-2xl border border-white/15 backdrop-blur-xl px-6 py-6 shadow-[0_30px_80px_-30px_rgba(255,255,255,0.15)]">
-              <div className="flex items-center justify-between mb-6">
-                <div className="flex items-center gap-1.5">
-                  <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-                </div>
+            <div className="panel relative rounded-2xl border border-white/15 px-6 py-6">
+              <div className="flex items-center justify-end mb-6">
                 <div className="flex items-center gap-1.5 text-xs text-gray-400">
                   <Radio className="h-3.5 w-3.5 text-white" />
                   En línea
@@ -62,7 +54,7 @@ export default function ControlInterfaceSection() {
 
               <div className="grid grid-cols-3 gap-3 mb-6">
                 {stats.map((stat) => (
-                  <div key={stat.label} className="rounded-xl border border-white/10 bg-white/5 px-3 py-3">
+                  <div key={stat.label} className="">
                     <span className="text-[11px] text-gray-400">{stat.label}</span>
                     <div className="mt-1 text-lg font-medium" style={{ letterSpacing: '-0.02em' }}>
                       {stat.value}
@@ -75,21 +67,15 @@ export default function ControlInterfaceSection() {
                 ))}
               </div>
 
-              <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-4 mb-4">
+              <div className="border-t border-white/10 pt-4 mb-4">
                 <span className="text-[11px] text-gray-400 mb-2 block">Rendimiento — 7 días</span>
                 <svg viewBox="0 0 100 40" className="w-full h-16" preserveAspectRatio="none">
-                  <defs>
-                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="white" stopOpacity="0.25" />
-                      <stop offset="100%" stopColor="white" stopOpacity="0" />
-                    </linearGradient>
-                  </defs>
-                  <polygon points={`0,40 ${chartPoints} 100,40`} fill="url(#chartFill)" />
+                  <polygon points={`0,40 ${chartPoints} 100,40`} fill="white" fillOpacity="0.1" />
                   <polyline points={chartPoints} fill="none" stroke="white" strokeWidth="1.5" />
                 </svg>
               </div>
 
-              <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-4">
+              <div className="border-t border-white/10 pt-4">
                 <span className="text-[11px] text-gray-400 mb-3 block">Uso diario</span>
                 <div className="flex items-end gap-2 h-12">
                   {bars.map((height, index) => (
