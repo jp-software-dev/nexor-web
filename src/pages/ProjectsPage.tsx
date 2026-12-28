@@ -19,9 +19,8 @@ export default function ProjectsPage() {
       <section className="bg-black text-white px-6 pt-16 pb-24 md:px-12 lg:px-16">
         <div className="mx-auto max-w-6xl">
           <Reveal>
-            <span className="text-sm uppercase tracking-widest text-gray-400">Proyectos</span>
             <h1
-              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
+              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
               style={{ letterSpacing: '-0.04em' }}
             >
               Proyectos entregados, resultados medibles.
@@ -32,25 +31,21 @@ export default function ProjectsPage() {
             </p>
           </Reveal>
 
-          <div className="grid gap-8 md:grid-cols-2">
-            {caseStudies.map((item, index) => (
-              <Reveal key={item.id} delay={index * 100}>
-                <div className="liquid-glass border border-white/10 rounded-2xl p-8 h-full flex flex-col">
-                  <span className="text-xs uppercase tracking-widest text-gray-400">{item.sector}</span>
-                  <h2 className="text-xl md:text-2xl font-medium mt-2 mb-4" style={{ letterSpacing: '-0.02em' }}>
-                    {item.title}
-                  </h2>
-                  <p className="text-gray-300 mb-8 flex-1">{item.description}</p>
-                  <div className="flex items-end justify-between border-t border-white/10 pt-6">
-                    <span className="text-xs text-gray-500">{item.client}</span>
-                    <span className="text-2xl font-normal" style={{ letterSpacing: '-0.02em' }}>
-                      {item.result}
-                    </span>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
+          <ul className="divide-y divide-white/10 border-y border-white/10">
+          {caseStudies.map((item) => (
+            <li key={item.id} className="grid gap-3 py-8 md:grid-cols-[1fr_16rem] md:gap-10">
+              <div>
+                <h2 className="text-xl font-medium">{item.title}</h2>
+                <p className="mt-1 text-sm text-gray-500">{item.sector}</p>
+                <p className="mt-3 text-gray-300">{item.description}</p>
+              </div>
+              <div className="md:text-right">
+                <div className="text-2xl">{item.result}</div>
+                <span className="text-sm text-gray-500">{item.client}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
         </div>
       </section>
 

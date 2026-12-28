@@ -104,9 +104,8 @@ export default function ContactPage() {
       <section className="bg-black text-white px-6 pt-16 pb-24 md:px-12 lg:px-16">
         <div className="mx-auto max-w-6xl">
           <Reveal>
-            <span className="text-sm uppercase tracking-widest text-gray-400">Contacto</span>
             <h1
-              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
+              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
               style={{ letterSpacing: '-0.03em' }}
             >
               Solicita tu cotización.
@@ -118,7 +117,7 @@ export default function ContactPage() {
           </Reveal>
 
           <div className="grid gap-8 lg:grid-cols-5">
-            <Reveal delay={100} className="lg:col-span-3 liquid-glass border border-white/10 rounded-2xl p-8">
+            <Reveal delay={100} className="lg:col-span-3 panel border border-white/10 rounded-2xl p-8">
               {submitted ? (
                 <div className="flex h-full flex-col items-center justify-center text-center py-16">
                   <CheckCircle2 className="h-12 w-12 mb-4 text-white" />
@@ -133,7 +132,7 @@ export default function ContactPage() {
                       setForm(initialForm);
                       setSubmitted(false);
                     }}
-                    className="mt-6 liquid-glass border border-white/20 px-6 py-2 rounded-lg text-sm font-medium transition-colors duration-200 hover:bg-white hover:text-black"
+                    className="mt-6 panel border border-white/20 px-6 py-2 rounded-lg text-sm font-medium transition-colors duration-200 hover:bg-white hover:text-black"
                   >
                     Enviar otra solicitud
                   </button>
@@ -261,7 +260,7 @@ export default function ContactPage() {
                     </button>
                     <button
                       type="submit"
-                      className="liquid-glass border border-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black flex items-center justify-center gap-2"
+                      className="panel border border-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black flex items-center justify-center gap-2"
                     >
                       <WhatsAppIcon className="h-4 w-4" />
                       Enviar por WhatsApp

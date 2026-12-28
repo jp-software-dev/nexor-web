@@ -18,15 +18,15 @@ function HabitatPanel({ image, label, caption, heightClassName, strength = 0.08 
         <img
           src={image}
           alt={label}
-          className="h-full w-full object-cover grayscale-[0.4] contrast-[1.05]"
+          className="h-full w-full object-cover"
           loading="lazy"
         />
       </div>
 
-      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-black/10" />
+      <div className="absolute inset-0 bg-black/20" />
 
-      <div className="liquid-glass absolute bottom-4 left-4 right-4 rounded-xl px-4 py-3">
-        <span className="text-xs uppercase tracking-widest text-gray-400">{label}</span>
+      <div className="panel absolute bottom-4 left-4 right-4 rounded-xl px-4 py-3">
+        <span className="text-sm text-gray-400">{label}</span>
         <p className="mt-1 text-sm text-white">{caption}</p>
       </div>
     </div>
@@ -38,9 +38,8 @@ export default function HabitatSection() {
     <section className="bg-black text-white px-6 py-24 md:px-12 lg:px-16 overflow-hidden">
       <div className="mx-auto max-w-6xl">
         <Reveal duration={800}>
-          <span className="text-sm uppercase tracking-widest text-gray-400">El producto en su hábitat</span>
           <h2
-            className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
+            className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-2xl"
             style={{ letterSpacing: '-0.03em' }}
           >
             Diseñado para la línea de producción. Validado en el laboratorio clínico.

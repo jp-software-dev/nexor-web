@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Check, ArrowRight } from 'lucide-react';
+import { Check } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
 import Reveal from '../components/Reveal';
 import ProcessSteps from '../components/ProcessSteps';
@@ -33,9 +33,8 @@ export default function SolutionDetailPage() {
       <section className="bg-black text-white px-6 pt-16 pb-20 md:px-12 lg:px-16">
         <div className="mx-auto max-w-5xl">
           <Reveal>
-            <span className="text-sm uppercase tracking-widest text-gray-400">{solution.category}</span>
             <h1
-              className="mt-3 text-4xl md:text-5xl lg:text-6xl font-normal mb-6 max-w-3xl"
+              className="text-4xl md:text-5xl lg:text-6xl font-normal mb-6 max-w-3xl"
               style={{ letterSpacing: '-0.04em' }}
             >
               {solution.title}
@@ -44,7 +43,7 @@ export default function SolutionDetailPage() {
           </Reveal>
 
           <Reveal delay={150}>
-            <div className="liquid-glass border border-white/20 rounded-2xl p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-16">
+            <div className="panel border border-white/20 rounded-2xl p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 mb-16">
               <div>
                 <p className="text-sm text-gray-400 mb-1">Cotización a la medida</p>
                 <p className="text-lg text-white max-w-md">
@@ -59,13 +58,12 @@ export default function SolutionDetailPage() {
                   className="bg-white text-black text-center px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-gray-100 flex items-center justify-center gap-2"
                 >
                   Cotizar ahora
-                  <ArrowRight className="h-4 w-4" />
                 </Link>
                 <a
                   href={whatsappLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="liquid-glass border border-white/20 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black flex items-center justify-center gap-2"
+                  className="panel border border-white/20 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black flex items-center justify-center gap-2"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
                   Cotizar por WhatsApp
@@ -97,7 +95,7 @@ export default function SolutionDetailPage() {
                 {solution.industries.map((item) => (
                   <li
                     key={item}
-                    className="liquid-glass border border-white/10 rounded-xl px-5 py-4 text-gray-200"
+                    className="border-b border-white/10 pb-4 text-gray-200"
                   >
                     {item}
                   </li>
@@ -110,7 +108,7 @@ export default function SolutionDetailPage() {
             <ProcessSteps steps={solution.process} title="Cómo entregamos tu proyecto" />
           </div>
 
-          <Reveal className="liquid-glass border border-white/10 rounded-2xl p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 text-center sm:text-left">
+          <Reveal className="panel border border-white/10 rounded-2xl p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 text-center sm:text-left">
             <div>
               <h3 className="text-xl font-medium mb-1">¿Hablamos de tu proyecto?</h3>
               <p className="text-gray-400 text-sm">Cotización técnica sin costo, respuesta en menos de 24 horas.</p>
@@ -120,7 +118,6 @@ export default function SolutionDetailPage() {
               className="inline-flex items-center justify-center gap-2 bg-white text-black px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-gray-100 shrink-0"
             >
               Solicitar cotización
-              <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>
         </div>

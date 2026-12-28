@@ -14,17 +14,14 @@ export default function ProcessSteps({ steps, title = 'Cómo trabajamos contigo'
           {title}
         </h2>
       </Reveal>
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-        {steps.map((step, index) => (
-          <Reveal key={step.title} delay={index * 100}>
-            <div className="liquid-glass border border-white/10 rounded-xl p-6 h-full">
-              <span className="text-3xl font-light text-gray-500">{String(index + 1).padStart(2, '0')}</span>
-              <h3 className="text-base font-medium mt-3 mb-2">{step.title}</h3>
-              <p className="text-sm text-gray-400">{step.description}</p>
-            </div>
-          </Reveal>
+      <ol className="max-w-3xl list-decimal divide-y divide-white/10 pl-6 marker:text-xl marker:text-gray-500">
+        {steps.map((step) => (
+          <li key={step.title} className="py-5 pl-3">
+            <h3 className="text-base font-medium mb-1">{step.title}</h3>
+            <p className="text-gray-400">{step.description}</p>
+          </li>
         ))}
-      </div>
+      </ol>
     </div>
   );
 }

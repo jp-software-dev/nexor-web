@@ -20,9 +20,8 @@ export default function QualityPage() {
       <section className="bg-black text-white px-6 pt-16 pb-20 md:px-12 lg:px-16">
         <div className="mx-auto max-w-5xl">
           <Reveal>
-            <span className="text-sm uppercase tracking-widest text-gray-400">Calidad</span>
             <h1
-              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
+              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
               style={{ letterSpacing: '-0.04em' }}
             >
               La calidad no se inspecciona al final, se construye en cada paso.
@@ -33,20 +32,18 @@ export default function QualityPage() {
             </p>
           </Reveal>
 
-          <div className="grid gap-6 sm:grid-cols-3 mb-20">
-            {certifications.map((cert, index) => (
-              <Reveal key={cert.name} delay={index * 100}>
-                <div className="liquid-glass border border-white/10 rounded-2xl p-6 h-full">
-                  <ShieldCheck className="h-6 w-6 text-white mb-4" />
-                  <h2 className="text-base font-medium mb-2">{cert.name}</h2>
-                  <p className="text-sm text-gray-400">{cert.description}</p>
-                </div>
-              </Reveal>
+          <ul className="mb-20 divide-y divide-white/10 border-y border-white/10">
+            {certifications.map((cert) => (
+              <li key={cert.name} className="flex flex-col gap-2 py-6 md:flex-row md:items-center md:gap-8">
+                <ShieldCheck className="h-6 w-6 shrink-0 text-white" />
+                <h2 className="text-lg font-medium md:w-64">{cert.name}</h2>
+                <p className="text-gray-400 md:flex-1">{cert.description}</p>
+              </li>
             ))}
-          </div>
+          </ul>
 
           <Reveal>
-            <div className="liquid-glass border border-white/10 rounded-2xl p-8 grid grid-cols-2 gap-8 md:grid-cols-4">
+            <div className="border-t border-white/10 pt-8 grid grid-cols-2 gap-8 md:grid-cols-4">
               {stats.map((stat) => (
                 <div key={stat.label} className="text-center">
                   <div className="text-3xl md:text-4xl font-normal" style={{ letterSpacing: '-0.03em' }}>
