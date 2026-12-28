@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Barlow', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
       },
     },
   },

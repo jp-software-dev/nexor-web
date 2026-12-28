@@ -19,8 +19,9 @@ export default function AboutPage() {
       <section className="bg-black text-white px-6 pt-16 pb-20 md:px-12 lg:px-16">
         <div className="mx-auto max-w-5xl">
           <Reveal>
+            <span className="text-sm uppercase tracking-widest text-gray-400">Nosotros</span>
             <h1
-              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-6 max-w-3xl"
+              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-6 max-w-3xl"
               style={{ letterSpacing: '-0.04em' }}
             >
               Manufactura con estándares que tu operación puede exigir.
@@ -60,14 +61,16 @@ export default function AboutPage() {
               Lo que nos guía
             </h2>
           </Reveal>
-          <dl className="divide-y divide-white/10 border-y border-white/10">
-            {companyValues.map((value) => (
-              <div key={value.title} className="grid gap-2 py-6 md:grid-cols-[16rem_1fr] md:gap-8">
-                <dt className="text-lg font-medium">{value.title}</dt>
-                <dd className="text-gray-400">{value.description}</dd>
-              </div>
+          <div className="grid gap-6 sm:grid-cols-3 mb-4">
+            {companyValues.map((value, index) => (
+              <Reveal key={value.title} delay={index * 100}>
+                <div className="liquid-glass border border-white/10 rounded-2xl p-6 h-full">
+                  <h3 className="text-base font-medium mb-2">{value.title}</h3>
+                  <p className="text-sm text-gray-400">{value.description}</p>
+                </div>
+              </Reveal>
             ))}
-          </dl>
+          </div>
         </div>
       </section>
 

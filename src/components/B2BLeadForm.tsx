@@ -79,7 +79,7 @@ export default function B2BLeadForm() {
 
   return (
     <section className="bg-black text-white px-6 py-24 md:px-12 lg:px-16">
-      <Reveal className="mx-auto max-w-3xl panel border border-white/10 rounded-2xl px-6 py-10 sm:px-10 sm:py-12">
+      <Reveal className="mx-auto max-w-3xl liquid-glass border border-white/10 rounded-2xl px-6 py-10 sm:px-10 sm:py-12">
         {submitted ? (
           <div className="flex flex-col items-center justify-center text-center py-10">
             <CheckCircle2 className="h-12 w-12 mb-4 text-white" />
@@ -93,15 +93,16 @@ export default function B2BLeadForm() {
                 setForm(initialForm);
                 setSubmitted(false);
               }}
-              className="mt-6 panel border border-white/20 px-6 py-2 rounded-lg text-sm font-medium transition-colors duration-200 hover:bg-white hover:text-black"
+              className="mt-6 liquid-glass border border-white/20 px-6 py-2 rounded-lg text-sm font-medium transition-colors duration-200 hover:bg-white hover:text-black"
             >
               Enviar otra solicitud
             </button>
           </div>
         ) : (
           <>
+            <span className="text-sm uppercase tracking-widest text-gray-400">Solicita una propuesta</span>
             <h2
-              className="text-2xl md:text-3xl lg:text-4xl font-normal mb-8 max-w-xl"
+              className="mt-3 text-2xl md:text-3xl lg:text-4xl font-normal mb-8 max-w-xl"
               style={{ letterSpacing: '-0.03em' }}
             >
               Habla con un ingeniero sobre tu proyecto.
@@ -216,7 +217,7 @@ export default function B2BLeadForm() {
                   type="button"
                   disabled={!isFormValid}
                   onClick={sendToWhatsApp}
-                  className={`panel border px-8 py-3 rounded-lg font-medium transition-colors duration-200 flex items-center justify-center ${
+                  className={`liquid-glass border px-8 py-3 rounded-lg font-medium transition-colors duration-200 flex items-center justify-center ${
                     isFormValid
                       ? 'border-white/20 text-white hover:bg-white hover:text-black cursor-pointer'
                       : 'border-white/10 text-white/40 opacity-50 cursor-not-allowed'
