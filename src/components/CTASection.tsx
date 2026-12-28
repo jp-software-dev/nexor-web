@@ -16,7 +16,7 @@ export default function CTASection({
 }: CTASectionProps) {
   return (
     <section className="bg-black text-white px-6 py-24 md:px-12 lg:px-16">
-      <Reveal className="mx-auto max-w-3xl text-center panel border border-white/10 rounded-2xl px-8 py-14">
+      <Reveal className="mx-auto max-w-3xl text-center liquid-glass border border-white/10 rounded-2xl px-8 py-14">
         <h2 className="text-2xl md:text-3xl lg:text-4xl font-normal mb-4" style={{ letterSpacing: '-0.03em' }}>
           {title}
         </h2>
@@ -33,7 +33,7 @@ export default function CTASection({
           </a>
           <Link
             to="/contacto"
-            className="panel border border-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black"
+            className="liquid-glass border border-white/20 text-white px-8 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-white hover:text-black"
           >
             Ir al formulario de contacto
           </Link>

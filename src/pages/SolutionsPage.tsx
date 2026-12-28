@@ -19,8 +19,9 @@ export default function SolutionsPage() {
       <section className="bg-black text-white px-6 pt-16 pb-4 md:px-12 lg:px-16">
         <div className="mx-auto max-w-6xl">
           <Reveal>
+            <span className="text-sm uppercase tracking-widest text-gray-400">Soluciones</span>
             <h1
-              className="text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
+              className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-4 max-w-3xl"
               style={{ letterSpacing: '-0.04em' }}
             >
               Todo lo que tu línea de producción necesita, integrado.

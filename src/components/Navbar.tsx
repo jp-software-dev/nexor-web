@@ -16,7 +16,7 @@ export default function Navbar() {
 
   return (
     <header className="px-6 md:px-12 lg:px-16 pt-6">
-      <nav className="panel rounded-xl px-4 py-2 flex items-center justify-between">
+      <nav className="liquid-glass rounded-xl px-4 py-2 flex items-center justify-between">
         <Link to="/" className="text-xl font-semibold tracking-tight text-white" onClick={() => setOpen(false)}>
           NEXOR <span className="text-gray-400 font-normal">Industrial</span>
         </Link>
@@ -52,7 +52,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="panel rounded-xl mt-2 px-4 py-4 flex flex-col gap-4 lg:hidden">
+        <div className="liquid-glass rounded-xl mt-2 px-4 py-4 flex flex-col gap-4 lg:hidden">
           {navLinks.map((link) => (
             <Link
               key={link.label}

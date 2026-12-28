@@ -54,8 +54,9 @@ export default function TechSpecsSection() {
     <section id="especificaciones" className="bg-black text-white px-6 py-24 md:px-12 lg:px-16">
       <div className="mx-auto max-w-6xl">
         <Reveal duration={800}>
+          <span className="text-sm uppercase tracking-widest text-gray-400">Especificaciones técnicas</span>
           <h2
-            className="text-3xl md:text-4xl lg:text-5xl font-normal mb-10 max-w-2xl"
+            className="mt-3 text-3xl md:text-4xl lg:text-5xl font-normal mb-10 max-w-2xl"
             style={{ letterSpacing: '-0.03em' }}
           >
             Los números que le importan a tu equipo de ingeniería.
@@ -72,7 +73,7 @@ export default function TechSpecsSection() {
                 className={`shrink-0 whitespace-nowrap rounded-full border text-[11px] sm:text-sm font-medium px-3 py-1.5 sm:px-6 sm:py-2.5 transition-colors duration-200 ${
                   filter === cat.id
                     ? 'bg-white text-black border-white'
-                    : 'panel border-white/15 text-gray-300 hover:text-white'
+                    : 'liquid-glass border-white/15 text-gray-300 hover:text-white'
                 }`}
               >
                 {cat.label}
@@ -81,15 +82,19 @@ export default function TechSpecsSection() {
           </div>
         </Reveal>
 
-        <dl className="divide-y divide-white/10 border-y border-white/10">
-          {visibleSpecs.map((spec) => (
-            <div key={spec.label} className="flex items-center gap-4 py-5">
-              <spec.icon className="h-5 w-5 shrink-0 text-white" strokeWidth={1.5} />
-              <dt className="flex-1 text-gray-400">{spec.label}</dt>
-              <dd className="text-right text-lg font-medium">{spec.value}</dd>
-            </div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {visibleSpecs.map((spec, index) => (
+            <Reveal key={spec.label} delay={index * 80}>
+              <div className="liquid-glass border border-white/10 rounded-2xl p-6 h-full">
+                <spec.icon className="h-5 w-5 text-white mb-4" strokeWidth={1.5} />
+                <div className="text-lg font-medium mb-1" style={{ letterSpacing: '-0.02em' }}>
+                  {spec.value}
+                </div>
+                <p className="text-sm text-gray-400">{spec.label}</p>
+              </div>
+            </Reveal>
           ))}
-        </dl>
+        </div>
       </div>
     </section>
   );

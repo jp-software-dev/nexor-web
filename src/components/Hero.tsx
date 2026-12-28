@@ -51,6 +51,16 @@ export default function Hero() {
 
         <div className="flex-1 flex items-end pb-10 sm:pb-16 lg:pb-20 px-6 sm:px-12 md:px-20 lg:px-28">
           <div className="max-w-md">
+            <Link
+              to="/soluciones"
+              className="inline-flex items-center gap-1.5 text-[11.5px] font-medium text-blue-500 hover:text-blue-600 transition-colors mb-3 group cursor-pointer"
+            >
+              Integración Industrial y Médica B2B
+              <span className="inline-block transition-transform duration-200 group-hover:translate-x-0.5">
+                →
+              </span>
+            </Link>
+
             <h1 className="text-[1.5rem] sm:text-[1.75rem] leading-[1.15] font-medium text-gray-900 tracking-tight mb-3">
               Robótica biónica inteligente diseñada para empresas que exigen precisión.
             </h1>
@@ -67,6 +77,7 @@ export default function Hero() {
               className="inline-flex items-center gap-2 text-[13px] font-medium text-blue-500 border border-blue-400 rounded-full px-5 py-2.5 hover:bg-blue-500 hover:text-white hover:border-blue-500 transition-all duration-200 group cursor-pointer"
             >
               Solicitar demostración técnica
+              <span className="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
             </a>
           </div>
         </div>
