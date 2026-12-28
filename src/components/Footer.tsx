@@ -26,11 +26,11 @@ function TikTok({ className }: { className?: string }) {
 }
 
 const socialLinks = [
+  { label: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/vanguarddevsec' },
   { label: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/profile.php?id=61591900231802' },
   { label: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/vanguard.devsec' },
   { label: 'TikTok', icon: TikTok, href: 'https://www.tiktok.com/@vanguarddevsec' },
   { label: 'YouTube', icon: Youtube, href: 'https://www.youtube.com/@vanguarddevsec' },
-  { label: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/vanguarddevsec' },
 ];
 
 export default function Footer() {
