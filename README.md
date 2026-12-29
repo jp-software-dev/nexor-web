@@ -91,7 +91,7 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 | Rutas | React Router 7 |
 | Estilos | Tailwind CSS 3, PostCSS, Autoprefixer y CSS propio para el efecto de vidrio |
 | Iconos | Lucide React |
-| Compilación | Vite 5 |
+| Compilación | Vite 6 |
 | Fuentes | Inter (Google Fonts) |
 | Alojamiento | Vercel |
 
