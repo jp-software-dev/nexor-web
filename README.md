@@ -1,4 +1,11 @@
-# NEXOR Industrial — Sitio web B2B
+<div align="center">
+
+# 🦾 NEXOR Industrial
+
+**Sitio web B2B de varias páginas para manufactura de precisión, automatización y robótica biónica.**
+React, TypeScript, Vite y Tailwind CSS.
+
+🌐 **Sitio en vivo:** [nexor-industrial-web.vercel.app](https://nexor-industrial-web.vercel.app)
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -7,11 +14,9 @@
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Demo en vivo:** <https://nexor-industrial-web.vercel.app>
+</div>
 
-Sitio corporativo de **NEXOR Industrial**, una empresa que ofrece manufactura de precisión, automatización industrial y robótica biónica (efectores robóticos y prótesis) a otras empresas. Presenta sus soluciones, especificaciones, casos de éxito y certificaciones, y convierte a las visitas en prospectos enviando las solicitudes de cotización directo al WhatsApp del equipo de ventas.
-
-Es una aplicación de una sola página en React y TypeScript, compilada con Vite y con estilos de Tailwind CSS. Las páginas se manejan en el cliente con React Router y todo el contenido vive en archivos de datos tipados, para editarlo sin tocar los componentes.
+---
 
 ## Recorrido del sitio
 
@@ -23,9 +28,32 @@ Es una aplicación de una sola página en React y TypeScript, compilada con Vite
 <tr><td width="50%" valign="top"><img src="docs/calidad.jpg" alt="Calidad" width="100%"><br><sub>Calidad</sub></td><td width="50%" valign="top"><img src="docs/contacto.jpg" alt="Contacto" width="100%"><br><sub>Contacto</sub></td></tr>
 </table>
 
-**Redes enlazadas en el pie:** [LinkedIn](https://www.linkedin.com/in/vanguarddevsec) · [Facebook](https://www.facebook.com/profile.php?id=61591900231802) · [Instagram](https://www.instagram.com/vanguard.devsec) · [TikTok](https://www.tiktok.com/@vanguarddevsec) · [YouTube](https://www.youtube.com/@vanguarddevsec), de Vanguard DevSec. El botón flotante abre su WhatsApp.
+El pie enlaza a las redes sociales y el botón flotante abre WhatsApp.
 
-## Páginas
+## 📑 Contenido
+
+- [Descripción general](#-descripción-general)
+- [Páginas](#-páginas)
+- [Funciones](#-funciones)
+- [Tecnologías](#-tecnologías)
+- [Estructura del proyecto](#-estructura-del-proyecto)
+- [Ejecutarlo en local](#-ejecutarlo-en-local)
+- [Personalización](#-personalización)
+- [Ramas](#-ramas)
+- [Datos reales pendientes](#-datos-reales-pendientes)
+- [Despliegue](#-despliegue)
+
+---
+
+## 📖 Descripción general
+
+Sitio corporativo de **NEXOR Industrial**, una empresa que ofrece manufactura de precisión, automatización industrial y robótica biónica (efectores robóticos y prótesis) a otras empresas. Presenta sus soluciones, especificaciones, casos de éxito y certificaciones, y convierte a las visitas en prospectos enviando las solicitudes de cotización directo al WhatsApp del equipo de ventas.
+
+Es una aplicación de una sola página en React y TypeScript, compilada con Vite y con estilos de Tailwind CSS. Las páginas se manejan en el cliente con React Router y todo el contenido vive en archivos de datos tipados, para editarlo sin tocar los componentes.
+
+---
+
+## 🗂 Páginas
 
 | Ruta | Página | Qué muestra |
 | --- | --- | --- |
@@ -39,7 +67,9 @@ Es una aplicación de una sola página en React y TypeScript, compilada con Vite
 
 Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en la ficha técnica.
 
-## Funciones
+---
+
+## ✨ Funciones
 
 - **Formularios de prospectos por WhatsApp:** el formulario del inicio y el de contacto redactan un mensaje con los datos y lo abren en WhatsApp con un enlace `wa.me`. No requiere backend ni base de datos. El de contacto permite elegir el servicio de interés.
 - **Protección del formulario:** campo trampa oculto contra bots, teléfono que solo admite dígitos, validación de correo, eliminación de `<` y `>` en todos los campos antes de armar el mensaje y botones de envío deshabilitados hasta llenar lo obligatorio.
@@ -51,7 +81,9 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 - **Navegación:** barra adaptable con menú móvil y regreso al inicio de la página en cada cambio de ruta.
 - **Diseño adaptable:** clases de Tailwind pensadas primero para móvil; las pestañas de filtro se desplazan horizontalmente en pantallas chicas.
 
-## Tecnologías
+---
+
+## 🛠 Tecnologías
 
 | Capa | Herramientas |
 | --- | --- |
@@ -63,7 +95,9 @@ Las rutas desconocidas llevan al inicio. `/#especificaciones` abre el inicio en 
 | Fuentes | Inter (Google Fonts) |
 | Alojamiento | Vercel |
 
-## Estructura del proyecto
+---
+
+## 📁 Estructura del proyecto
 
 ```
 nexor-web/
@@ -88,7 +122,9 @@ nexor-web/
 └── vercel.json             # Reescritura SPA hacia index.html
 ```
 
-## Ejecutarlo en local
+---
+
+## 🚀 Ejecutarlo en local
 
 Requisitos: [Node.js](https://nodejs.org/) 18 o superior.
 
@@ -107,23 +143,31 @@ Vite muestra la URL local (normalmente <http://localhost:5173>).
 | `npm run build` | Revisa tipos con `tsc` y compila en `dist/`. |
 | `npm run preview` | Sirve la compilación de producción en local. |
 
-## Personalización
+---
+
+## 🎨 Personalización
 
 - **Datos de la empresa, WhatsApp, dirección, horarios y mapa:** `src/config/site.ts`.
 - **Servicios, casos de éxito, cifras y certificaciones:** archivos de `src/data/`. Los servicios nuevos obtienen su página de detalle automáticamente mediante su `slug`.
 - **SEO:** la llamada a `useDocumentMeta` al inicio de cada página, más las etiquetas base y el JSON-LD de `index.html`. El dominio aparece en `src/config/site.ts`, `index.html`, `public/robots.txt` y `public/sitemap.xml`; si cambia, actualízalo en los cuatro.
 
-## Ramas
+---
+
+## 🌐 Ramas
 
 | Rama | Propósito |
 | --- | --- |
 | `main` | Rama principal y producción. |
 | `development` | Trabajo diario. Vercel genera una vista previa; se integra a `main` para publicar. |
 
-## Datos reales pendientes
+---
 
-Estos siguen siendo de ejemplo y conviene reemplazarlos antes de usar el sitio comercialmente: correo de contacto (hoy muestra «tu correo aquí», en `src/config/site.ts`), dirección (`src/config/site.ts` y el JSON-LD de `index.html`) y los enlaces de redes sociales en `src/components/Footer.tsx`.
+## 📌 Datos reales pendientes
 
-## Despliegue
+Estos siguen siendo de ejemplo y conviene reemplazarlos antes de usar el sitio comercialmente: correo de contacto (hoy muestra «tu correo aquí», en `src/config/site.ts`) y dirección (`src/config/site.ts` y el JSON-LD de `index.html`).
+
+---
+
+## 🚢 Despliegue
 
 Desplegado en Vercel. `vercel.json` reescribe todas las rutas a `index.html` para que React Router atienda las visitas directas a páginas como `/contacto`. Comando de compilación: `npm run build`; carpeta de salida: `dist`.
